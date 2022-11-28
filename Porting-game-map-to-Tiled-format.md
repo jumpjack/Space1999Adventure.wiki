@@ -15,12 +15,16 @@ To convert to Tiled format, we need single .png images with transparency rather 
 - Import all .png images as a new tileset in Tiled **(TBW descrizione, screenshots)**
 - Export Tiled tileset as .json file "**s1999tileset.json**"
 
+![image](https://user-images.githubusercontent.com/1620953/204231057-dc5ad8a0-feec-4623-9715-346109249892.png)
+
+
 Now we have 3 files:
  - space1999.txt
  - tileset.txt
  - s1999tileset.json
 
 By merging and processing these files, we obtain a game map in Tiled format. [oric2tileset.html](https://github.com/jumpjack/Space1999Adventure/blob/main/oric2tileset.html) file is used to do this.
+
 
 # Technical details
 
