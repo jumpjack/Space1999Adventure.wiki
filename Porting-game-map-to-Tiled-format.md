@@ -25,7 +25,8 @@ Now we have 3 files:
 
 By merging and processing these files, we obtain a game map in Tiled format. [oric2tileset.html](https://github.com/jumpjack/Space1999Adventure/blob/main/oric2tileset.html) file is used to do this. The process performed by this file is described in image below:
 
-![image](https://user-images.githubusercontent.com/1620953/204235360-70df8e3e-0567-4e4b-9628-8d8ce0d41917.png)
+![image](https://user-images.githubusercontent.com/1620953/204235958-63275e2d-d513-44dc-9c34-71617ef0bb4e.png)
+
 
 
 
