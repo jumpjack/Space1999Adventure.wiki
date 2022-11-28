@@ -1,4 +1,30 @@
-### Tiles size
+# Summary of the conversion process
+
+Original sources contains:
+- File **space1999.txt** - tiles used in each room, with this format per each line:
+     - X, Y, Layer, TILENAME | TILEFLAGS
+- File **tileset.txt** - filenames associated to tiles, with this format per each line:
+     -  TILENAME filename.bmp maskname.bmp
+- Folder \Sources\game source\world\space1999tiles , containing all .bmp files for images and masks
+
+To convert to Tiled format, we need single .png images with transparency rather than couples of .bmp files. This is the procedure used to create a Tiled game map from original Space1999 resources:
+
+- Convert all .bmp images to .png images, because .bmp does not support transparency and requires masking, while .png supports transparent color
+- Normalize the size of all images to 24 pixel, because original are sometimes 12 pixel large and other times 24 pixel large, but Tiled require one singole width
+- Merge main .bmp file and mask .bmp file  into one single .png file with transparency
+- Import all .png images as a new tileset in Tiled **(TBW descrizione, screenshots)**
+- Export Tiled tileset as .json file "**s1999tileset.json**"
+
+Now we have 3 files:
+ - space1999.txt
+ - tileset.txt
+ - s1999tileset.json
+
+By merging and processing these files, we obtain a game map in Tiled format. [oric2tileset.html](https://github.com/jumpjack/Space1999Adventure/blob/main/oric2tileset.html) file is used to do this.
+
+# Technical details
+
+## Tiles size
 
 Tiles have various sizes: width is always multiple of 12; height is apparently "free":
 
@@ -20,10 +46,7 @@ Tiles have various sizes: width is always multiple of 12; height is apparently "
 
 The different widths "confuse" Tiled, which expect all tiles to have same widths, so images set should be modified to have all tiles of same width = 24, so as to fit in a Tiled map which expects 24x12 tiles.
 
-
-## Conversion
-
-### Converting images
+## Converting images to standard size
 
 This Imagemagick commandline doubles the width of an image without stretching it, but just adding empty space:
 
@@ -37,7 +60,8 @@ To apply to all images in a folder we shall use **mogrify**:
 
     mogrify  -background transparent -gravity west -extent 24x -format bmp -path . *.png
 
-### Tiles transparency
+
+## Tiles transparency
 
 Some tiles are also made of main image and transparency mask; to get a couple into a single .PNG image with transparency, ImageMagick can be used (in the mask, black is the transparent color.):
 
@@ -80,30 +104,8 @@ for /f "tokens=1,2,3" %%a in (tileset.txt) do (
 endlocal
 ```
 
-### Converting game map
+## Converting the game map
 
 Once all the new images with transparency are available, they can be imported into Tiled "as they are", into a new tileset; then we export such tileset as a .json file, which can be processed by [this HTML page](https://github.com/jumpjack/Space1999Adventure/blob/main/oric2tileset.html) to create a tilemap in Tiled format.
 
-## Summary of the conversion process
 
-Original sources contains:
-- File **space1999.txt** - tiles used in each room, with this format per each line:
-     - X, Y, Layer, TILENAME | TILEFLAGS
-- File **tileset.txt** - filenames associated to tiles, with this format per each line:
-     -  TILENAME filename.bmp maskname.bmp
-- Folder \Sources\game source\world\space1999tiles , containing all .bmp files for images and masks
-
-To convert to Tiled format, we need single .png images with transparency rather than couples of .bmp files. This is the procedure used to create a Tiled game map from original Space1999 resources:
-
-- Convert all .bmp images to .png images, because .bmp does not support transparency and requires masking, while .png supports transparent color
-- Normalize the size of all images to 24 pixel, because original are sometimes 12 pixel large and other times 24 pixel large, but Tiled require one singole width
-- Merge main .bmp file and mask .bmp file  into one single .png file with transparency
-- Import all .png images as a new tileset in Tiled **(TBW descrizione, screenshots)**
-- Export Tiled tileset as .json file "**s1999tileset.json**"
-
-Now we have 3 files:
- - space1999.txt
- - tileset.txt
- - s1999tileset.json
-
-By merging and processing these files, we obtain a game map in Tiled format. [oric2tileset.html]https://github.com/jumpjack/Space1999Adventure/blob/main/oric2tileset.html) file is used to do this.
