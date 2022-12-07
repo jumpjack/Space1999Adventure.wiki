@@ -38,8 +38,10 @@ Engines tested:
     - active: no, discontinued
     - community/support: no
     - can be used offline: no
-    - map: ok (had to edit source: "empty" tile (value=0) was not supported)
-    - levels: **not supported, source to be edited**
+    - map: **partially ok**
+        - had to edit source: "empty" tile (value=0) was not supported
+        - **tile flipping not supported, need to edit source code, or to create one flipped version of each tile**
+        - levels: **not supported, source to be edited**
     - collisions: ok
     - occlusions: ok
     - objects: to do
