@@ -17,7 +17,7 @@ Engines tested:
     - map:  ok
     - levels: ok
     - collisions: ok
-    - occlusions: **I'm stuck**: player is drawn in front or behind all tiles depending on position of layer; [swithicing](https://github.com/jumpjack/WrightIsometricTest) to "[Wright!](https://github.com/kesiev/Wright)" engine for testing
+    - occlusions: **I'm stuck**: player is drawn in front or behind all tiles depending on position of layer; **[swithicing](https://github.com/jumpjack/WrightIsometricTest) to "[Wright!](https://github.com/kesiev/Wright)" engine for further testing**
     - player sprite: to do
     - objects: to do
     - achievements: to do
@@ -28,7 +28,7 @@ Engines tested:
     - can be used offline: ok
     - map: ok
     - levels: ok
-    - collisions: work weirdly; very complex proprietary "JSON language" used; switching to "jsIso" engine for testing
+    - collisions: only one isometric demo exists, designed for a specific size of tiles (32x32) and map (8x8); source code should be modified to support specific tiles dimensions of Space1999 (24x12) and specific map dimensions (10x10), but "Wright!" uses a very complex proprietary "JSON language"; **switching to "jsIso" engine for further testing**
     - occlusions: as above
     - player sprite: ok
     - objects: to do
