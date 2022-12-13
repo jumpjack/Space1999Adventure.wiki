@@ -15,7 +15,7 @@ Engines tested:
     * Added debug plugin: copied debugPanel.js in /js folder from [here](https://github.com/melonjs/examples/blob/d929c937990a0bddc6f18b91c556d91c8417a0c2/text/plugin/debug/debugPanel.js) and refereced in index.js as explained [here](http://melonjs.github.io/tutorial-platformer/tutorial_step2/index.html) ; enable by adding #debug at the end of the url, the press S to show/hide data, and click on "hitbox" to show collision areas.
     - can be used offline: no
     - map:  ok
-    - levels: ok
+    - levels: **nok - only one level loaded from TMX**
     - collisions: ok
     - occlusions: **I'm stuck**: player is drawn in front or behind all tiles depending on position of layer; **[swithicing](https://github.com/jumpjack/WrightIsometricTest) to "[Wright!](https://github.com/kesiev/Wright)" engine for further testing**
     - player sprite: to do
