@@ -39,8 +39,8 @@ Engines tested:
     - community/support: no
     - can be used offline: no
     - map: **partially ok**
-        - had to edit source: "empty" tile (value=0) was not supported
-        - **tile flipping not supported, need to edit source code, or to create one flipped version of each tile**
+        - empty tiles support: **no, had to edit source**
+        - tile flipping support: **no, need to edit source code, or to create one flipped version of each tile**
         - levels: **not supported, source to be edited**
     - collisions: ok
     - occlusions: ok
@@ -52,10 +52,10 @@ Engines tested:
     - community/support: yes
     - can be used offline: no
     - map: 
-        - "empty" tiles support:
+        - empty tiles support: yes
         - tile flipping support: no
-        - levels support:
-    - collisions: to do
+        - levels support: **defective?**
+    - collisions: **implemented manually**
     - occlusions: ok
     - objects: to do
     - achievements: to do
