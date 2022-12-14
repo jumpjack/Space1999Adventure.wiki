@@ -46,4 +46,18 @@ Engines tested:
     - occlusions: ok
     - objects: to do
     - achievements: to do
+- **Phaser3**
+   - documentation available: yes
+    - active: yes
+    - community/support: yes
+    - can be used offline: no
+    - map: 
+        - "empty" tiles support:
+        - tile flipping support: no
+        - levels support:
+    - collisions: to do
+    - occlusions: ok
+    - objects: to do
+    - achievements: to do
+
 
