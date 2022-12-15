@@ -53,11 +53,11 @@ Engines tested:
     - can be used offline: no
     - map: 
         - empty tiles support: yes
-        - tile flipping support: no
-        - levels support: **defective?**
+        - tile flipping support: yes
+        - levels support: ok
     - collisions: **implemented manually**
-    - occlusions: ok
-    - objects: to do
+    - occlusions: ok (**almost...**)
+    - objects: ok
     - achievements: to do
 
 
